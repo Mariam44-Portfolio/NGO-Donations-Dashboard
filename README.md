@@ -65,7 +65,11 @@ Assignments Table
 
 The tables were connected using donor ID and assignment ID to support combined analysis.
 
-Dataset source: [[Kaggle – Charity Donations Dataset](https://www.kaggle.com/datasets/ronakbadhe/charity-donations)
+Dataset source:
+
+The dataset used for this analysis was obtained from Kaggle:
+
+[Kaggle – Charity Donations Dataset](https://www.kaggle.com/datasets/ronakbadhe/charity-donations)
 
 4. Tools and Technologies
 
