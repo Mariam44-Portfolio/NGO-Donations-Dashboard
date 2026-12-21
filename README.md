@@ -155,9 +155,9 @@ Based on the findings, the following actions could support improved fundraising 
 
 
 ## 12. Project Files
-
-- [View and Download Excel Dashboard Workbook](NGO%20Donation%20Data-Dashboard.xlsx)
+-[Download Excel Dashboard Workbook](NGO%20Donation%20Data-Dashboard.xlsx)
 - [View Dashboard Screenshot](Screenshot%202026%20NGO%20DASHBOARD.png)
+- 
 
 ## 13. Skills Demonstrated
 
