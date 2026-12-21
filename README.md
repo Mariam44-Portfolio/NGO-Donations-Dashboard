@@ -151,8 +151,8 @@ Based on the findings, the following actions could support improved fundraising 
 5. Monitor fundraising performance regularly using KPI reporting.
 
 ## 11. Dashboard Preview
-
 ![NGO Donations Dashboard](Screenshot%202026%20NGO%20DASHBOARD.png)
+
 
 ## 12. Project Files
 
